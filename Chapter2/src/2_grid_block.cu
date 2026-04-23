@@ -1,8 +1,12 @@
 /*
-*2_grid_block
-*/
+ * 文件名: 2_grid_block.cu
+ * 文件中文名: CUDA 网格与线程块关系示例
+ * 作者: hidewood
+ */
+
 #include <cuda_runtime.h>
 #include <stdio.h>
+
 int main(int argc,char ** argv)
 {
   int nElem=1024;
@@ -25,4 +29,3 @@ int main(int argc,char ** argv)
   cudaDeviceReset();
   return 0;
 }
-

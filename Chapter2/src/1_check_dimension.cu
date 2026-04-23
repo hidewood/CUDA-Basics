@@ -1,8 +1,12 @@
 /*
-*1_check_dimension
-*/
+ * 文件名: 1_check_dimension.cu
+ * 文件中文名: CUDA 线程维度检查示例
+ * 作者: hidewood
+ */
+
 #include <cuda_runtime.h>
 #include <stdio.h>
+
 __global__ void checkIndex(void)
 {
   printf("threadIdx:(%d,%d,%d) blockIdx:(%d,%d,%d) blockDim:(%d,%d,%d)\
@@ -10,6 +14,7 @@ __global__ void checkIndex(void)
   blockIdx.x,blockIdx.y,blockIdx.z,blockDim.x,blockDim.y,blockDim.z,
   gridDim.x,gridDim.y,gridDim.z);
 }
+
 int main(int argc,char **argv)
 {
   int nElem=6;
@@ -21,11 +26,3 @@ int main(int argc,char **argv)
   cudaDeviceReset();
   return 0;
 }
-
-```md
-预期输出：
-grid.x 2 grid.y 1 grid.z 1
-block.x 3 block.y 1 block.z 1
-
-```
-
