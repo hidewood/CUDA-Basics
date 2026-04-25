@@ -1,4 +1,4 @@
-# HPC / TS CUDA 学习仓库
+# HPC / TD CUDA 学习仓库
 
 这是一个按章节整理的 CUDA 学习仓库，当前主要记录：
 
